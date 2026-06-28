@@ -53,9 +53,9 @@ if page == "Overview":
     # KPI metrics
     total = len(cc)
     if cc['churn'].dtype == 'object':
-    churned = cc['churn'].value_counts()['Yes']
-else:
-    churned = cc['churn'].value_counts()[1]
+     churned = cc['churn'].value_counts()['Yes']
+    else:
+     churned = cc['churn'].value_counts()[1]
 
     churn_rate = churned / total * 100
 
