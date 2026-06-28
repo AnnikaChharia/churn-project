@@ -20,8 +20,7 @@ def load_model():
 
 cc = load_data()
 model = load_model()
-
-# --- Rebuild x_test, y_test (same pipeline as notebook) ---
+    # --- Rebuild x_test, y_test (same pipeline as notebook) ---
 @st.cache_data
 def get_test_data():
     df = cc.copy()
@@ -38,8 +37,7 @@ def get_test_data():
     smote = SMOTE(random_state=42)
     x_train, y_train = smote.fit_resample(x_train, y_train)
     return x_test, y_test, X.columns.tolist()
-
-x_test, y_test, feature_cols = get_test_data()
+)
 
 # --- Sidebar navigation ---
 st.sidebar.title("Navigation")
